@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:11:35.544Z",
+  "generated_at": "2026-11-28T21:28:34.364Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -794,6 +794,19 @@
       "last_pushed_at": "2026-11-27T19:11:34.943Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:245": {
+      "kind": "problem",
+      "id": "245",
+      "title": "Hypergeometric Distribution PMF",
+      "difficulty": "medium",
+      "category": "Probability",
+      "url": "https://www.deep-ml.com/problems/245",
+      "path": "problems/0245-hypergeometric-distribution-pmf",
+      "first_solved_at": "2026-11-28T21:28:33.720Z",
+      "last_pushed_at": "2026-11-28T21:28:33.720Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
