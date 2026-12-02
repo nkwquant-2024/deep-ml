@@ -1,5 +1,13 @@
 def conditional_probability(joint_distribution: dict) -> float:
-    p_ab = joint_distribution[('A', 'B')]
-    p_b = p_ab + joint_distribution[('`A', 'B')]
+    """
+    Compute conditional probability P(A|B) from a joint probability distribution.
 
-    return round(p_ab / p_b, 4)
+    Args:
+        joint_distribution (dict): dictionary with keys ('A','B'), ('A','`B'), ('`A','B'), ('`A','`B')
+
+    Returns:
+        float: Conditional probability P(A|B)
+    """
+    # Your code here
+    P_B = joint_distribution[('`A','B')]+joint_distribution[('A','B')]
+    return joint_distribution[('A','B')]/P_B
